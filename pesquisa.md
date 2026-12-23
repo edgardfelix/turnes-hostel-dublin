@@ -8,3 +8,8 @@
 - Arte antiga cita brasileirosnairlanda.com e hostel em Naas. Confirmar relação/site atual antes de afirmar ausência de site.
 - Fotos reais: thumbnails dos reels oficiais @turnes_hostel (chegada aeroporto, Dublin à noite, parque unidade Dublin, escritório com bandeiras, Kilkenny). Sem foto interna de quartos localizada; pedir ao Rafael.
 - Confirmar: unidades/cidades atuais, preços, vagas, caução, contrato, pet policy, busca aeroporto, suporte PPS/banco, logo alta resolução, inglês.
+
+## V2 23/12/2026 (refeita, v1 rejeitada seca)
+- Jiro Build free: templates gratuitos nao tinham real estate/hospitality; referencia escolhida Furniture Showroom Landing Page (H&G), ritmo editorial de moradia, hero imagem grande, secoes arejadas. Sem copiar marca/texto.
+- React Bits adaptado vanilla: SplitText, BlurText/reveal, ShinyText CTA, SpotlightCard, TiltedCard, ScrollReveal, Magnet, Aurora, Particles, marquee.
+- Imagens reais dos reels oficiais recortadas fora do botao play, brilho/contraste/cor/nitidez. Sem foto interna localizada; pedir ao Rafael.
